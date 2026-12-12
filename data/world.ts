@@ -5,7 +5,7 @@ export const contact = {
   github: "https://github.com/Somyaaaaa23",
   linkedin: "https://www.linkedin.com/in/somya-upadhyay-720094280/",
   leetcode: "https://leetcode.com/u/somyaaaaa23/",
-  resume: "/Somya-Upadhyay-Resume.pdf",
+  resume: "/upadhyay_somya_23.pdf",
 };
 
 export type Offering = {
@@ -69,8 +69,7 @@ export const offerings: Offering[] = [
     facts: [
       "“Explainable Drug Adoption Forecasting using Knowledge Graphs” · accepted at IDBA 2026 (Springer LAIS series)",
       "“The Idiographic Shift in Computational Psychiatry” · selected for presentation at ICBAI 2026, IIM Bangalore",
-      "SanchaarSetu · submitted to ANTIC-2026 (IIIT Lucknow, Springer CCIS)",
-      "Interested in explainable ML, knowledge graphs and graph learning",
+      "SanchaarSetu  Accepted to ANTIC-2026 (IIIT Lucknow, Springer CCIS)",
     ],
   },
   {
@@ -149,35 +148,8 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "saviher",
-    no: "01",
-    year: "2024",
-    script: "Savi",
-    bold: "HER",
-    name: "SaviHer",
-    tag: "Women-safety app",
-    about: "A women's safety app that makes emergency help easier to reach: one tap raises an SOS with photo proof, while geofenced safety zones and verified volunteers add a wider safety net.",
-    problem: "In an emergency, every extra step between feeling unsafe and reaching help costs time, and there is often no record of what happened.",
-    stack: ["Flutter", "Dart"],
-    screens: [
-      { src: "/projects/saviher-home.jpg", caption: "home: one-tap SOS, trusted contacts, trip sharing and Savibot", width: 620, height: 1230 },
-      { src: "/projects/saviher-sos.jpg", caption: "SOS with instant camera capture and a voice trigger", width: 620, height: 1230 },
-      { src: "/projects/saviher-safety-map.jpg", caption: "safety map with 20 nearby police stations", width: 572, height: 1144 },
-      { src: "/projects/saviher-geofence.jpg", caption: "geofenced safety zones on the map", width: 572, height: 1144 },
-    ],
-    highlights: [
-      "Registered under the iStart Rajasthan program",
-      "Presented at the Jaipur Literature Festival (JLF '26) on 18 January 2026",
-      "Emergency alerts to trusted contacts, by tapping SOS or by voice",
-      "Instant image capture as proof when an SOS is raised",
-      "Geofencing with red and green safety zones",
-      "Volunteer verification",
-    ],
-    link: "https://github.com/Somyaaaaa23/Sheshield",
-  },
-  {
     id: "graphsentinel",
-    no: "02",
+    no: "01",
     year: "2026",
     script: "Graph",
     bold: "SENTINEL",
@@ -202,7 +174,7 @@ export const projects: Project[] = [
   },
   {
     id: "pharmadrishti",
-    no: "03",
+    no: "02",
     year: "2026",
     script: "Pharma",
     bold: "DRISHTI",
@@ -223,7 +195,7 @@ export const projects: Project[] = [
   },
   {
     id: "sanchaarsetu",
-    no: "04",
+    no: "03",
     year: "2026",
     script: "Sanchaar",
     bold: "SETU",
@@ -246,6 +218,33 @@ export const projects: Project[] = [
       "137 / 137 real conflicts caught, and 12,846 hash-chained audit entries verified intact",
     ],
     link: "https://github.com/Somyaaaaa23/SanchaarSetu",
+  },
+  {
+    id: "saviher",
+    no: "04",
+    year: "2024",
+    script: "Savi",
+    bold: "HER",
+    name: "SaviHer",
+    tag: "Women-safety app",
+    about: "A women's safety app that makes emergency help easier to reach: one tap raises an SOS with photo proof, while geofenced safety zones and verified volunteers add a wider safety net.",
+    problem: "In an emergency, every extra step between feeling unsafe and reaching help costs time, and there is often no record of what happened.",
+    stack: ["Flutter", "Dart"],
+    screens: [
+      { src: "/projects/saviher-home.jpg", caption: "home: one-tap SOS, trusted contacts, trip sharing and Savibot", width: 620, height: 1230 },
+      { src: "/projects/saviher-sos.jpg", caption: "SOS with instant camera capture and a voice trigger", width: 620, height: 1230 },
+      { src: "/projects/saviher-safety-map.jpg", caption: "safety map with 20 nearby police stations", width: 572, height: 1144 },
+      { src: "/projects/saviher-geofence.jpg", caption: "geofenced safety zones on the map", width: 572, height: 1144 },
+    ],
+    highlights: [
+      "Registered under the iStart Rajasthan program",
+      "Presented at the Jaipur Literature Festival (JLF '26) on 18 January 2026",
+      "Emergency alerts to trusted contacts, by tapping SOS or by voice",
+      "Instant image capture as proof when an SOS is raised",
+      "Geofencing with red and green safety zones",
+      "Volunteer verification",
+    ],
+    link: "https://github.com/Somyaaaaa23/Sheshield",
   },
   {
     id: "agentic-rfp",

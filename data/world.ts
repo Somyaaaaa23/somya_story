@@ -279,6 +279,6 @@ export const recruiterSnapshot = {
   title: "Somya Upadhyay",
   role: "B.Tech CSE, BIT Mesra (2023–2027) · 8.74 CGPA · Software & AI/ML builder",
   summary: "I build products, explore applied machine learning, and enjoy working on problems that connect technology with real people. Most recently I led a gamified fintech product end to end as a software developer intern.",
-  strengths: ["Full-stack product development", "Applied AI/ML & graph learning", "Research · 2 accepted papers", "Leadership & outreach"],
+  strengths: ["Full-stack product development", "Applied AI/ML & graph learning", "Research · 3 accepted papers", "Leadership & outreach"],
   note: "Theme winner at AI FOR BHARAT · Top 40 of 1600+ at iDEA Hackathon 2.0 · LeetCode 1622",
 };

@@ -1,12 +1,44 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Gloock, Instrument_Serif, Inter_Tight, Pinyon_Script } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const display = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-display", display: "swap" });
-const script = Pinyon_Script({ subsets: ["latin"], weight: "400", variable: "--font-script", display: "swap" });
-const sans = Inter_Tight({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
-const hand = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-hand", display: "swap" });
-const bullet = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500"], style: ["normal", "italic"], variable: "--font-bullet", display: "swap" });
+const display = localFont({
+  src: [
+    { path: "./fonts/instrument-serif-regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/instrument-serif-italic.woff2", weight: "400", style: "italic" },
+  ],
+  variable: "--font-display",
+  display: "swap",
+});
+const script = localFont({
+  src: "./fonts/pinyon-script-regular.woff2",
+  weight: "400",
+  style: "normal",
+  variable: "--font-script",
+  display: "swap",
+});
+const sans = localFont({
+  src: "./fonts/inter-tight-variable.woff2",
+  weight: "100 900",
+  style: "normal",
+  variable: "--font-sans",
+  display: "swap",
+});
+const hand = localFont({
+  src: "./fonts/gloock-regular.woff2",
+  weight: "400",
+  style: "normal",
+  variable: "--font-hand",
+  display: "swap",
+});
+const bullet = localFont({
+  src: [
+    { path: "./fonts/cormorant-garamond-normal.woff2", weight: "300 700", style: "normal" },
+    { path: "./fonts/cormorant-garamond-italic.woff2", weight: "300 700", style: "italic" },
+  ],
+  variable: "--font-bullet",
+  display: "swap",
+});
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
